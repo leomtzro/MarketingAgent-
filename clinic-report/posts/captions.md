@@ -68,25 +68,30 @@ Publicar uno por semana, en este orden: el botón roto pega más fuerte y es el 
 
 ---
 
-## Post 5 · Lo que sí puedes cambiar
-**Archivos:** `out/p5-1.png` → `out/p5-6.png` (seis diapositivas, no cuatro)
-**Imán:** `research/Meridian-Tabla-Eleccion-de-Clinica.pdf` — esto es lo que se manda a quien escriba.
+## Post 5 · Top 3 factores
+**Archivos:** `out/p5-1.png` → `out/p5-6.png` (seis diapositivas)
+**Imán:** `research/Meridian-Tabla-Eleccion-de-Clinica.pdf` — se manda a quien escriba.
 
-**Fuente:** `research/eleccion-de-clinica-cinco-estudios-2026-11.pdf`. Son cinco estudios publicados,
-no trabajo de campo nuestro en Tijuana. El pie de las diapositivas rojas dice "Revisión de cinco
-estudios" y no "Diagnóstico Tijuana" por esa razón. No cambiar eso.
+**Fuente:** `research/eleccion-de-clinica-cinco-estudios-2026-11.pdf`. Cinco estudios publicados,
+no trabajo de campo nuestro. El pie rojo dice "Revisión de cinco estudios". No cambiar eso.
 
-**Regla de este carrusel:** sólo entran factores que la clínica puede mover y que tienen evidencia
-fuerte o moderada. Nada que hable mal de la publicidad.
+**Estructura:** porcentaje grande, conteo crudo debajo. Cada problema trae tres pasos que el dueño
+sí puede hacer solo; el pie de cada diapositiva dice cuál es el que se cae con el tiempo. El cierre
+ofrece ayuda sin costo, sin pedir nada a cambio.
 
-> La distancia pesa en 38 de 38 estudios. Y no puedes mover tu clínica.
+> Top 3 factores por los que tienes menos clientes de los que puedes atender.
 >
-> Pero lo que más se repite en la literatura sí está en tus manos: el tiempo de espera y la disponibilidad de cita (22 de 22 estudios), la limpieza y la información del consultorio (19 de 19), el tiempo en la sala (27 de 30) y las reseñas en línea (17 de 20).
+> Revisamos cinco estudios publicados sobre cómo elige un paciente. Cuatro cosas aparecen casi en todos:
 >
-> Un dato que nos hizo parar: una clínica con 4 estrellas tiene 3.6 veces más probabilidad de ser elegida que una con 2. Y la calificación de la clínica pesó más que la del propio doctor.
+> 100% · Tiempo de espera y disponibilidad de cita
+> 100% · Limpieza e información del consultorio
+> 90% · Tiempo en la sala de espera
+> 85% · Reseñas en línea y sitio web
 >
-> Son cinco estudios publicados, no datos nuestros. Si quieres la tabla completa, mándanos un mensaje y te la pasamos.
+> En el carrusel están los tres problemas y cómo empezar con cada uno. Todo es gratis y lo puedes hacer tú.
 >
-> #marketingmedico #clinicasprivadas #consultoriomedico #reseñas #atencionalpaciente #tijuana #bajacalifornia #medicosmexico
+> Si tienes alguna duda con cualquier paso, mándanos un DM y te ayudamos sin costo. No necesitas trabajar con nosotros para que te resolvamos una duda.
+>
+> #marketingmedico #clinicasprivadas #consultoriomedico #googlemybusiness #reseñas #atencionalpaciente #tijuana #medicosmexico
 
 **Para el primer comentario, no en el pie.**
