@@ -57,7 +57,7 @@ export const POSTS = [
 
 { id:"p5", tag:"Top 3 factores", foot:"Meridian · Revisión de cinco estudios",
   slides:[
-   {kind:"hook", lbl:"Lo que encontramos", h:"Top 3 factores por los que tienes <em>menos clientes</em> de los que puedes atender.",
+   {kind:"hook", lbl:"Lo que encontramos", h:"Top 3 factores por los que tienes <em>menos pacientes</em> de los que puedes atender.",
     sub:"Cinco estudios publicados. Y los tres se arreglan sin gastar en anuncios."},
 
    {lbl:"Lo que aparece casi en cada estudio", h:"Cuatro hallazgos. Tres problemas.",

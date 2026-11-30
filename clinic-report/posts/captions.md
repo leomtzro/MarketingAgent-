@@ -79,7 +79,7 @@ no trabajo de campo nuestro. El pie rojo dice "Revisión de cinco estudios". No 
 sí puede hacer solo; el pie de cada diapositiva dice cuál es el que se cae con el tiempo. El cierre
 ofrece ayuda sin costo, sin pedir nada a cambio.
 
-> Top 3 factores por los que tienes menos clientes de los que puedes atender.
+> Top 3 factores por los que tienes menos pacientes de los que puedes atender.
 >
 > Revisamos cinco estudios publicados sobre cómo elige un paciente. Cuatro cosas aparecen casi en todos:
 >
