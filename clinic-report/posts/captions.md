@@ -65,3 +65,26 @@ Publicar uno por semana, en este orden: el botón roto pega más fuerte y es el 
 > Lo que sí baja el costo es material nuevo. En el carrusel están las tres señales de que tu anuncio ya se cansó y dónde verlas.
 >
 > #metaads #publicidad #clinicas #tijuana
+
+---
+
+## Post 5 · Lo que de verdad decide
+**Archivos:** `out/p5-1.png` → `out/p5-6.png` (seis diapositivas, no cuatro)
+
+**Fuente:** `research/eleccion-de-clinica-cinco-estudios-2026-11.pdf`. Son cinco estudios
+publicados, no trabajo de campo nuestro en Tijuana. El pie de las diapositivas rojas dice
+"Revisión de cinco estudios" y no "Diagnóstico Tijuana" por esa razón. No cambiar eso.
+
+> Le pidieron a 348 pacientes que ordenaran 16 razones para elegir clínica.
+>
+> La publicidad quedó en el último lugar.
+>
+> Nosotros vendemos publicidad, así que esto va en contra nuestra. Pero lo que más se repite en la literatura es otra cosa: el tiempo de espera y la disponibilidad de cita (22 de 22 estudios), cómo se comunica el doctor (36 de 36), la limpieza y la información del consultorio (19 de 19), y las reseñas en línea (17 de 20).
+>
+> Un dato que nos hizo parar: una clínica con 4 estrellas tiene 3.6 veces más probabilidad de ser elegida que una con 2. Y la calificación de la clínica pesó más que la del propio doctor.
+>
+> Son cinco estudios publicados, no nuestros. Si quieres la tabla completa, mándanos un mensaje y te la pasamos.
+>
+> #marketingmedico #clinicasprivadas #consultoriomedico #reseñas #atencionalpaciente #tijuana #bajacalifornia #medicosmexico
+
+**Para el primer comentario, no en el pie.**

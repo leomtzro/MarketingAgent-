@@ -5,7 +5,7 @@ const p=await(await b.newContext({viewport:{width:1080,height:1350},deviceScaleF
 await p.goto('file://'+process.cwd()+'/posts.html');
 await p.waitForTimeout(2500); await p.evaluate(()=>document.fonts.ready);
 for(const post of POSTS){
-  for(let i=1;i<=4;i++){
+  for(let i=1;i<=post.slides.length;i++){
     const id=`${post.id}-${i}`;
     await p.locator('#'+id).screenshot({path:`out/${id}.png`});
   }

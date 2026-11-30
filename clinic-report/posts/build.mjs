@@ -28,7 +28,22 @@ li{font-size:35px;line-height:1.36;color:#3a3a3d;padding-left:42px;position:rela
 li::before{content:"";position:absolute;left:0;top:16px;width:20px;height:3px;background:var(--accent)}
 .note{margin-top:auto;padding-top:40px;border-top:2px solid rgba(29,29,31,.14);
  font-size:30px;line-height:1.4;color:var(--muted);max-width:840px}
-.hook .foot{margin-top:auto;font-size:28px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.hook .foot,.close .foot{margin-top:auto;font-size:28px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.card.close{background:var(--accent);color:var(--cream)}
+.close .lbl{color:var(--cream);opacity:.8}
+.close h2{font-size:68px}
+.close h2 em{color:var(--cream)}
+.close li{color:rgba(247,244,240,.92)}
+.close li::before{background:var(--cream)}
+.close .sub{opacity:.9;margin-top:48px;font-size:34px}
+.stats{margin-top:52px;display:grid;gap:34px;max-width:880px}
+.srow{display:grid;grid-template-columns:270px 1fr;align-items:baseline;gap:30px;
+ padding-bottom:30px;border-bottom:2px solid rgba(29,29,31,.10)}
+.srow:last-child{border-bottom:0}
+.sn{font-family:"Fraunces",Georgia,serif;font-variation-settings:'SOFT' 0,'WONK' 0;
+ font-size:60px;font-weight:700;color:var(--accent);letter-spacing:-.02em;
+ font-variant-numeric:tabular-nums;white-space:nowrap}
+.st{font-size:31px;line-height:1.34;color:#3a3a3d}
 `;
 
 let html = `<!doctype html><html lang="es"><head><meta charset="utf-8">
@@ -39,18 +54,22 @@ let html = `<!doctype html><html lang="es"><head><meta charset="utf-8">
 for (const p of POSTS) {
   p.slides.forEach((s, i) => {
     const hook = s.kind === 'hook';
-    html += `<section class="card${hook ? ' hook' : ''}" id="${p.id}-${i + 1}">
- <div class="top"><img src="${hook ? 'mark-cream.png' : 'mark.png'}"><span class="pg">${i + 1} / 4</span></div>
+    const close = s.kind === 'close';
+    const red = hook || close;
+    html += `<section class="card${hook ? ' hook' : ''}${close ? ' close' : ''}" id="${p.id}-${i + 1}">
+ <div class="top"><img src="${red ? 'mark-cream.png' : 'mark.png'}"><span class="pg">${i + 1} / ${p.slides.length}</span></div>
  <div class="lbl">${s.lbl}</div>
  <h2>${s.h}</h2>
- ${s.sub ? `<p class="sub">${s.sub}</p>` : ''}
+ ${!close && s.sub ? `<p class="sub">${s.sub}</p>` : ''}
  ${s.body ? `<p class="body">${s.body}</p>` : ''}
  ${s.list ? `<ul>${s.list.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
+ ${close && s.sub ? `<p class="sub">${s.sub}</p>` : ''}
+ ${s.stats ? `<div class="stats">${s.stats.map(([n, t]) => `<div class="srow"><div class="sn">${n}</div><div class="st">${t}</div></div>`).join('')}</div>` : ''}
  ${s.note ? `<p class="note">${s.note}</p>` : ''}
- ${hook ? `<div class="foot">Meridian · Diagnóstico Tijuana</div>` : ''}
+ ${red ? `<div class="foot">${p.foot || 'Meridian · Diagnóstico Tijuana'}</div>` : ''}
 </section>`;
   });
 }
 html += `</body></html>`;
 writeFileSync('posts.html', html);
-console.log('posts.html written:', POSTS.length * 4, 'slides');
+console.log('posts.html written:', POSTS.reduce((n, p) => n + p.slides.length, 0), 'slides');

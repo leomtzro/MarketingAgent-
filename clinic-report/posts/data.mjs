@@ -54,4 +54,32 @@ export const POSTS = [
    {lbl:"Cómo se arregla", h:"Cambia el anuncio.<br>No el presupuesto.",
     body:"Subir el presupuesto de un anuncio cansado sube el costo. Lo que lo baja es material nuevo: otra foto, otro primer renglón, otro ángulo del mismo servicio. Déjalo correr dos semanas antes de juzgarlo.",
     note:"Agenda media hora al mes para esto. Es la media hora mejor pagada del mes."}]},
+
+{ id:"p5", tag:"Lo que de verdad decide", foot:"Meridian · Revisión de cinco estudios",
+  slides:[
+   {kind:"hook", lbl:"El hallazgo", h:"Le pidieron a 348 pacientes ordenar <em>16 razones</em> para elegir clínica. La publicidad quedó al final.",
+    sub:"Nosotros vendemos publicidad. Aun así, esto es lo que dice la evidencia."},
+
+   {lbl:"Qué quedó primero", h:"Cómo se ve y se siente el consultorio.",
+    list:["El ambiente del consultorio. Primero de 16; 52% lo calificó alto.","Varias especialidades en un mismo lugar. Segundo lugar; 49%.","Instalaciones buenas y modernas. Tercero."],
+    note:"Bahadori et al., 2016. 348 pacientes de consulta externa en Teherán, escala de 1 a 3."},
+
+   {lbl:"Lo que más se repite", h:"Cuatro cosas aparecen casi en cada estudio.",
+    stats:[["22 de 22","estudios: el tiempo de espera y la disponibilidad de cita cambian la decisión"],
+           ["36 de 36","cómo se comunica el doctor"],
+           ["19 de 19","limpieza e información del consultorio"],
+           ["17 de 20","reseñas en línea, redes y sitio web"]],
+    note:"Revisiones sistemáticas de 51 y 118 estudios en Europa, Norteamérica y Oceanía."},
+
+   {lbl:"El número que nos hizo parar", h:"Una clínica con 4 estrellas tiene <em>3.6 veces</em> más probabilidad de ser elegida que una con 2.",
+    body:"Y la calificación de la clínica pesó <b>más que la del propio doctor</b>. El paciente juzga el lugar antes que a la persona.",
+    note:"Zhu y Piercy, 2024. Experimento con 1,030 adultos en Estados Unidos."},
+
+   {lbl:"Casi nadie compara", h:"Solo 10% consideró seriamente otra opción.",
+    body:"El resto fue al más cercano, o a donde ya había ido antes, o a donde lo mandó su médico. <b>38 de 38 estudios</b> encontraron que la distancia pesa.",
+    note:"No compites por ser el mejor. Compites por ser el que ya estaba ahí cuando preguntaron."},
+
+   {kind:"close", lbl:"Qué hacer con esto", h:"Tres de esas cosas no dependen de tu ubicación ni de tu presupuesto.",
+    list:["Cuánto tardas en contestar.","Lo que dicen tus reseñas.","Cómo se ve tu consultorio en línea."],
+    sub:"¿Quieres la tabla completa de los cinco estudios? Mándanos un mensaje y te la pasamos."}]},
 ];
