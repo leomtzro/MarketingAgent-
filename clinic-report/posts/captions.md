@@ -68,22 +68,24 @@ Publicar uno por semana, en este orden: el botón roto pega más fuerte y es el 
 
 ---
 
-## Post 5 · Lo que de verdad decide
+## Post 5 · Lo que sí puedes cambiar
 **Archivos:** `out/p5-1.png` → `out/p5-6.png` (seis diapositivas, no cuatro)
+**Imán:** `research/Meridian-Tabla-Eleccion-de-Clinica.pdf` — esto es lo que se manda a quien escriba.
 
-**Fuente:** `research/eleccion-de-clinica-cinco-estudios-2026-11.pdf`. Son cinco estudios
-publicados, no trabajo de campo nuestro en Tijuana. El pie de las diapositivas rojas dice
-"Revisión de cinco estudios" y no "Diagnóstico Tijuana" por esa razón. No cambiar eso.
+**Fuente:** `research/eleccion-de-clinica-cinco-estudios-2026-11.pdf`. Son cinco estudios publicados,
+no trabajo de campo nuestro en Tijuana. El pie de las diapositivas rojas dice "Revisión de cinco
+estudios" y no "Diagnóstico Tijuana" por esa razón. No cambiar eso.
 
-> Le pidieron a 348 pacientes que ordenaran 16 razones para elegir clínica.
+**Regla de este carrusel:** sólo entran factores que la clínica puede mover y que tienen evidencia
+fuerte o moderada. Nada que hable mal de la publicidad.
+
+> La distancia pesa en 38 de 38 estudios. Y no puedes mover tu clínica.
 >
-> La publicidad quedó en el último lugar.
->
-> Nosotros vendemos publicidad, así que esto va en contra nuestra. Pero lo que más se repite en la literatura es otra cosa: el tiempo de espera y la disponibilidad de cita (22 de 22 estudios), cómo se comunica el doctor (36 de 36), la limpieza y la información del consultorio (19 de 19), y las reseñas en línea (17 de 20).
+> Pero lo que más se repite en la literatura sí está en tus manos: el tiempo de espera y la disponibilidad de cita (22 de 22 estudios), la limpieza y la información del consultorio (19 de 19), el tiempo en la sala (27 de 30) y las reseñas en línea (17 de 20).
 >
 > Un dato que nos hizo parar: una clínica con 4 estrellas tiene 3.6 veces más probabilidad de ser elegida que una con 2. Y la calificación de la clínica pesó más que la del propio doctor.
 >
-> Son cinco estudios publicados, no nuestros. Si quieres la tabla completa, mándanos un mensaje y te la pasamos.
+> Son cinco estudios publicados, no datos nuestros. Si quieres la tabla completa, mándanos un mensaje y te la pasamos.
 >
 > #marketingmedico #clinicasprivadas #consultoriomedico #reseñas #atencionalpaciente #tijuana #bajacalifornia #medicosmexico
 

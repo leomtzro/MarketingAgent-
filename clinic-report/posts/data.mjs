@@ -55,19 +55,15 @@ export const POSTS = [
     body:"Subir el presupuesto de un anuncio cansado sube el costo. Lo que lo baja es material nuevo: otra foto, otro primer renglón, otro ángulo del mismo servicio. Déjalo correr dos semanas antes de juzgarlo.",
     note:"Agenda media hora al mes para esto. Es la media hora mejor pagada del mes."}]},
 
-{ id:"p5", tag:"Lo que de verdad decide", foot:"Meridian · Revisión de cinco estudios",
+{ id:"p5", tag:"Lo que sí puedes cambiar", foot:"Meridian · Revisión de cinco estudios",
   slides:[
-   {kind:"hook", lbl:"El hallazgo", h:"Le pidieron a 348 pacientes ordenar <em>16 razones</em> para elegir clínica. La publicidad quedó al final.",
-    sub:"Nosotros vendemos publicidad. Aun así, esto es lo que dice la evidencia."},
-
-   {lbl:"Qué quedó primero", h:"Cómo se ve y se siente el consultorio.",
-    list:["El ambiente del consultorio. Primero de 16; 52% lo calificó alto.","Varias especialidades en un mismo lugar. Segundo lugar; 49%.","Instalaciones buenas y modernas. Tercero."],
-    note:"Bahadori et al., 2016. 348 pacientes de consulta externa en Teherán, escala de 1 a 3."},
+   {kind:"hook", lbl:"El punto", h:"La distancia pesa en <em>38 de 38 estudios</em>. Y no puedes mover tu clínica.",
+    sub:"Estas sí las puedes mover. Y pesan casi igual."},
 
    {lbl:"Lo que más se repite", h:"Cuatro cosas aparecen casi en cada estudio.",
     stats:[["22 de 22","estudios: el tiempo de espera y la disponibilidad de cita cambian la decisión"],
-           ["36 de 36","cómo se comunica el doctor"],
            ["19 de 19","limpieza e información del consultorio"],
+           ["27 de 30","el tiempo en lista de espera y en la sala"],
            ["17 de 20","reseñas en línea, redes y sitio web"]],
     note:"Revisiones sistemáticas de 51 y 118 estudios en Europa, Norteamérica y Oceanía."},
 
@@ -75,11 +71,15 @@ export const POSTS = [
     body:"Y la calificación de la clínica pesó <b>más que la del propio doctor</b>. El paciente juzga el lugar antes que a la persona.",
     note:"Zhu y Piercy, 2024. Experimento con 1,030 adultos en Estados Unidos."},
 
-   {lbl:"Casi nadie compara", h:"Solo 10% consideró seriamente otra opción.",
-    body:"El resto fue al más cercano, o a donde ya había ido antes, o a donde lo mandó su médico. <b>38 de 38 estudios</b> encontraron que la distancia pesa.",
-    note:"No compites por ser el mejor. Compites por ser el que ya estaba ahí cuando preguntaron."},
+   {lbl:"La más cara de ignorar", h:"Una mala visita y no vuelve.",
+    body:"La experiencia previa del propio paciente apareció en <b>13 de 14 estudios</b>. Es la fuente de información más importante que tiene, y pesa más que cualquier cosa que lea de ti.",
+    note:"Victoor et al., 2012. Revisión de 118 estudios."},
 
-   {kind:"close", lbl:"Qué hacer con esto", h:"Tres de esas cosas no dependen de tu ubicación ni de tu presupuesto.",
-    list:["Cuánto tardas en contestar.","Lo que dicen tus reseñas.","Cómo se ve tu consultorio en línea."],
+   {lbl:"Lo más barato de arreglar", h:"Que te puedan localizar.<br>Y que contestes.",
+    list:["Cita en horario y lugar convenientes. 15 estudios.","Que te alcancen por teléfono o internet. 5 estudios.","Recordatorios y seguimiento después de la cita. 12 estudios."],
+    note:"Ninguna de las tres necesita presupuesto. Necesitan que alguien tenga el teléfono."},
+
+   {kind:"close", lbl:"Qué revisar esta semana", h:"Tres preguntas con respuesta de sí o no.",
+    list:["¿Cuánto tardaste en contestar el último mensaje?","¿Cuántas reseñas nuevas tienes este mes?","¿Hay fotos reales de tu consultorio en línea?"],
     sub:"¿Quieres la tabla completa de los cinco estudios? Mándanos un mensaje y te la pasamos."}]},
 ];
