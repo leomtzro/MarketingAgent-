@@ -1,4 +1,9 @@
-# Pies de publicación — 4 carruseles
+# Pies de publicación — carruseles
+
+**ENTREGA (regla fija de Leo):** cada carrusel se entrega como **un solo PNG** con todas las
+diapositivas juntas, para abrir ese archivo y tener el carrusel completo. Nada de mandar las
+diapositivas sueltas, ni .zip, ni hojas de contacto. El export vive en
+`out/Meridian-<post>-Carrusel-Completo.png` y se genera apilando las diapositivas en vertical.
 Español. Sin venta, sin "nosotros lo hacemos". Ninguna clínica se nombra.
 Publicar uno por semana, en este orden: el botón roto pega más fuerte y es el más fácil de verificar.
 
