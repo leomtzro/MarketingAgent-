@@ -55,19 +55,19 @@ export const POSTS = [
     body:"Subir el presupuesto de un anuncio cansado sube el costo. Lo que lo baja es material nuevo: otra foto, otro primer renglón, otro ángulo del mismo servicio. Déjalo correr dos semanas antes de juzgarlo.",
     note:"Agenda media hora al mes para esto. Es la media hora mejor pagada del mes."}]},
 
-{ id:"p5", tag:"Top 3 factores", foot:"Meridian · Revisión de cinco estudios",
+{ id:"p5", tag:"Top 4 factores", foot:"Meridian · Revisión de cinco estudios",
   slides:[
-   {kind:"hook", lbl:"Lo que encontramos", h:"Top 3 factores por los que tienes <em>menos pacientes</em> de los que puedes atender.",
-    sub:"Cinco estudios publicados. Y los tres se arreglan sin gastar en anuncios."},
+   {kind:"hook", lbl:"Lo que encontramos", h:"Top 4 factores por los que tienes <em>menos pacientes</em> de los que puedes atender.",
+    sub:"Cinco estudios publicados. Y los cuatro se arreglan sin gastar en anuncios."},
 
-   {lbl:"Lo que aparece casi en cada estudio", h:"Cuatro hallazgos. Tres problemas.",
+   {lbl:"Lo que aparece casi en cada estudio", h:"Cuatro hallazgos.<br>Los cuatro se arreglan.",
     stats:[["100%","Tiempo de espera y disponibilidad de cita<span class=\"raw\">22 de 22 estudios</span>"],
            ["100%","Limpieza e información del consultorio<span class=\"raw\">19 de 19 estudios</span>"],
            ["90%","Tiempo en la sala de espera<span class=\"raw\">27 de 30 estudios</span>"],
            ["85%","Reseñas en línea y sitio web<span class=\"raw\">17 de 20 estudios</span>"]],
     note:"Revisiones sistemáticas de 51 y 118 estudios en Europa, Norteamérica y Oceanía."},
 
-   {lbl:"Problema 1 · El tiempo", h:"El paciente escribe a tres.<br>Agenda con el que contesta.",
+   {lbl:"Problema 1 · Cuánto tardas en contestar", h:"El paciente escribe a tres.<br>Agenda con el que contesta.",
     list:["Pon WhatsApp Business y deja un mensaje de bienvenida que conteste solo.","Decide quién trae el teléfono y en qué horario. Por escrito, no de palabra.","Mide cuánto tardas en contestar. Si no lo mides, no lo puedes bajar."],
     note:"Los tres son gratis. El tercero es el que casi nadie sostiene más de dos semanas."},
 
@@ -75,7 +75,11 @@ export const POSTS = [
     list:["Haz tu perfil de Google My Business con fotos reales del consultorio.","Sube horario, dirección y qué incluye la consulta. Sin «cotiza con nosotros».","Cambia las fotos cada temporada. Las de hace tres años se notan."],
     note:"El perfil lo haces en una tarde. Mantenerlo al día es lo que se cae."},
 
-   {lbl:"Problema 3 · Reseñas y sitio", h:"Lo que dicen de ti pesa más que lo que dices tú.",
+   {lbl:"Problema 3 · El tiempo en la sala", h:"Aguanta la espera.<br>No aguanta la sorpresa.",
+    list:["Agenda con holgura real, no con lo que te gustaría que durara la consulta.","Avisa por WhatsApp si vas retrasado, antes de que el paciente salga de su casa.","Pregunta al final: «¿cuánto esperaste?». Y apúntalo."],
+    note:"Avisar es gratis. Acordarse de avisar todos los días es lo que falla."},
+
+   {lbl:"Problema 4 · Reseñas y sitio", h:"Lo que dicen de ti pesa más que lo que dices tú.",
     list:["Pide la reseña el mismo día, cuando el paciente todavía está contento.","Contesta todas, también las malas. Esas se leen más.","Ten una página, aunque sea una sola, donde el paciente pueda decidir."],
     note:"Pedir reseñas es fácil una vez. Hacerlo cada semana es otra cosa."},
 

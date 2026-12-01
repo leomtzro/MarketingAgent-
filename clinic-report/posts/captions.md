@@ -68,18 +68,19 @@ Publicar uno por semana, en este orden: el botón roto pega más fuerte y es el 
 
 ---
 
-## Post 5 · Top 3 factores
-**Archivos:** `out/p5-1.png` → `out/p5-6.png` (seis diapositivas)
+## Post 5 · Top 4 factores
+**Archivos:** `out/p5-1.png` → `out/p5-7.png` (siete diapositivas)
 **Imán:** `research/Meridian-Tabla-Eleccion-de-Clinica.pdf` — se manda a quien escriba.
 
 **Fuente:** `research/eleccion-de-clinica-cinco-estudios-2026-11.pdf`. Cinco estudios publicados,
 no trabajo de campo nuestro. El pie rojo dice "Revisión de cinco estudios". No cambiar eso.
 
-**Estructura:** porcentaje grande, conteo crudo debajo. Cada problema trae tres pasos que el dueño
-sí puede hacer solo; el pie de cada diapositiva dice cuál es el que se cae con el tiempo. El cierre
-ofrece ayuda sin costo, sin pedir nada a cambio.
+**Estructura:** cuatro hallazgos, cuatro problemas, una diapositiva por problema y en el mismo
+orden que la lista de porcentajes. Porcentaje grande, conteo crudo debajo. Cada problema trae tres
+pasos que el dueño sí puede hacer solo; el pie de cada diapositiva dice cuál se cae con el tiempo.
+El cierre ofrece ayuda sin costo, sin pedir nada a cambio.
 
-> Top 3 factores por los que tienes menos pacientes de los que puedes atender.
+> Top 4 factores por los que tienes menos pacientes de los que puedes atender.
 >
 > Revisamos cinco estudios publicados sobre cómo elige un paciente. Cuatro cosas aparecen casi en todos:
 >
@@ -88,7 +89,7 @@ ofrece ayuda sin costo, sin pedir nada a cambio.
 > 90% · Tiempo en la sala de espera
 > 85% · Reseñas en línea y sitio web
 >
-> En el carrusel están los tres problemas y cómo empezar con cada uno. Todo es gratis y lo puedes hacer tú.
+> En el carrusel está cada uno y cómo empezar con él. Todo es gratis y lo puedes hacer tú.
 >
 > Si tienes alguna duda con cualquier paso, mándanos un DM y te ayudamos sin costo. No necesitas trabajar con nosotros para que te resolvamos una duda.
 >
